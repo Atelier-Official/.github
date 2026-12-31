@@ -8,6 +8,8 @@
 
 **Atelier-Official（异世界工坊）** 是 [Kaesong-Nan](https://github.com/Kaesong-Nan) 的 Minecraft 服务端工作室，专注把「异世界」的设定做成能编译、能运行的玩法系统——从核心框架库、五维属性与装备，到契约玩法、异火体系，再到技能动作与特效表现。
 
+> 🌐 工坊官网已上线：[atelier-official.github.io](https://atelier-official.github.io/) —— 五域项目、社区入口与工坊信条，都在这里。
+
 ## 💬 工坊社区
 
 工坊的 [GitHub Discussions](https://github.com/orgs/Atelier-Official/discussions) 已经开放，公告、想法、提问和作品分享都可以在这里聊：
@@ -43,7 +45,7 @@
 ## ✉ 联系
 
 - 主理人：[Kaesong-Nan](https://github.com/Kaesong-Nan)
-- 邮箱：[cdpixel.1@gmail.com](mailto:cdpixel.1@gmail.com)
+- 官网：[atelier-official.github.io](https://atelier-official.github.io/)
 - 社区：[GitHub Discussions](https://github.com/orgs/Atelier-Official/discussions)
 - 规范：[工坊公约](https://github.com/Atelier-Official/.github/blob/main/CODE_OF_CONDUCT.md) · [贡献指南](https://github.com/Atelier-Official/.github/blob/main/CONTRIBUTING.md) · [安全策略](https://github.com/Atelier-Official/.github/blob/main/SECURITY.md) · [帮助支持](https://github.com/Atelier-Official/.github/blob/main/SUPPORT.md)
 
