@@ -12,6 +12,8 @@
 
 工坊的 [GitHub Discussions](https://github.com/orgs/Atelier-Official/discussions) 已经开放，公告、想法、提问和作品分享都可以在这里聊：
 
+> 📌 [欢迎来到异世界工坊 · 社区开张公告](https://github.com/orgs/Atelier-Official/discussions/1) —— 先从这里看看各分区怎么玩。
+
 | 分区 | 用来聊什么 |
 | :--- | :--- |
 | 📣 [Announcements](https://github.com/orgs/Atelier-Official/discussions/categories/announcements) | 版本进展、开发日志与工坊公告 |
