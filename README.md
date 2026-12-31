@@ -8,6 +8,8 @@
 - 横幅资源：[`profile/assets/org-hero.svg`](https://github.com/Atelier-Official/.github/blob/main/profile/assets/org-hero.svg)
 - 备用资源：[`assets/org-hero.svg`](https://github.com/Atelier-Official/.github/blob/main/assets/org-hero.svg)
 - 组织主页：<https://github.com/Atelier-Official>
+- 工坊官网：<https://atelier-official.github.io/>
+- 官网源码：<https://github.com/Atelier-Official/Atelier-Official.github.io>
 - 工坊社区：<https://github.com/orgs/Atelier-Official/discussions>
 
 ## 社区默认配置
