@@ -1,0 +1,27 @@
+title: "[分享] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🙌 来展示你的作品、实机截图、技能特效或开发进展吧！
+  - type: textarea
+    id: showcase
+    attributes:
+      label: 分享内容
+      description: 介绍一下你做了什么、用了哪些项目或工具。
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: 截图 / 视频 / 链接
+      description: 可直接粘贴图片，或贴出视频、仓库、文档链接。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 想交流的点
+      description: 可选的：制作过程、踩坑经验，或希望听到的反馈。
+    validations:
+      required: false

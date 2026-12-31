@@ -1,0 +1,36 @@
+name: ✨ 功能建议
+description: 提出新功能、玩法机制或体验改进建议
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出想法！如果是开放讨论型点子，也可以直接发到 Discussions 的 Ideas 分区。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 背景与场景
+      description: 这个建议想解决什么问题或改善什么体验？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望的方案
+      description: 描述你希望它如何工作，越具体越好。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 备选方案与补充
+      description: 有没有考虑过其他实现方式，或需要补充的截图、参考？
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issues 与 Discussions，确认不是重复建议
+          required: true

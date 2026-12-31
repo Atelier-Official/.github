@@ -1,0 +1,34 @@
+title: "[想法] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        💡 欢迎分享玩法机制、系统设计与新项目点子。先说清楚问题，再聊方案。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决的问题
+      description: 现在哪里不够爽？为什么想改？
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法
+      description: 描述期望的规则、流程或效果。
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 参考与补充
+      description: 可选的参考实现、截图、已有项目或需要讨论的取舍。
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过 Discussions，确认没有相同主题
+          required: true

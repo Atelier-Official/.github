@@ -1,0 +1,36 @@
+title: "[提问] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🙏 提问前建议先看一眼文档与历史讨论；信息越完整，越容易得到准确回答。
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+      description: 清晰描述你想实现什么，或卡在了哪一步。
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: 已经尝试过什么
+      description: 列出你查过的文档、执行过的步骤或做过的排查。
+    validations:
+      required: false
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境
+      description: 服务端核心与版本、客户端版本、相关插件或模组版本。
+      placeholder: "例如：Paper 1.21.11 / Java 21"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志与截图
+      description: 相关报错、日志或截图；注意移除密钥等敏感信息。
+      render: shell
+    validations:
+      required: false

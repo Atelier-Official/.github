@@ -1,0 +1,28 @@
+title: "[公告] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        📣 用于发布版本进展、开发日志与工坊公告。
+  - type: input
+    id: summary
+    attributes:
+      label: 一句话摘要
+      description: 用一句话概括这条公告。
+      placeholder: "例如：Gestalt 技能框架进入实机测试阶段"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 公告内容
+      description: 展开说明更新内容、影响范围与后续安排。
+    validations:
+      required: true
+  - type: input
+    id: links
+    attributes:
+      label: 相关链接
+      description: 可选的文档、提交或项目链接。
+    validations:
+      required: false

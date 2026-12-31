@@ -1,0 +1,52 @@
+name: 🐛 问题反馈
+description: 报告可复现的 Bug 或异常行为
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填写完整信息，方便我们快速定位问题。
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题描述
+      description: 发生了什么？预期结果是什么？
+      placeholder: 简要描述问题现象与预期行为。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请按顺序写下能够稳定复现问题的步骤。
+      placeholder: |
+        1. 启动服务器并加载...
+        2. 执行命令...
+        3. 观察到的现象...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境
+      description: 服务端核心与版本、客户端版本、相关插件或模组版本。
+      placeholder: "例如：Paper 1.21.11 / Java 21 / Gestalt 客户端 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志与截图
+      description: 请粘贴相关日志或堆栈；截图可直接拖入文本框。注意移除密钥等敏感信息。
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issues 与 Discussions，确认不是重复问题
+          required: true
+        - label: 我已移除日志和截图中的敏感信息
+          required: true

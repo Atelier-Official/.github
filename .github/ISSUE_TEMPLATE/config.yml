@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 工坊 Discussions
+    url: https://github.com/orgs/Atelier-Official/discussions
+    about: 提问、想法与作品分享，请到工坊社区交流。
+  - name: ✉️ 联系主理人
+    url: mailto:cdpixel.1@gmail.com
+    about: 合作或不宜公开讨论的事项，请直接邮件联系。
