@@ -8,6 +8,21 @@
 
 **Atelier-Official（异世界工坊）** 是 [Kaesong-Nan](https://github.com/Kaesong-Nan) 的 Minecraft 服务端工作室，专注把「异世界」的设定做成能编译、能运行的玩法系统——从核心框架库、五维属性与装备，到契约玩法、异火体系，再到技能动作与特效表现。
 
+## 💬 工坊社区
+
+工坊的 [GitHub Discussions](https://github.com/orgs/Atelier-Official/discussions) 已经开放，公告、想法、提问和作品分享都可以在这里聊：
+
+| 分区 | 用来聊什么 |
+| :--- | :--- |
+| 📣 [Announcements](https://github.com/orgs/Atelier-Official/discussions/categories/announcements) | 版本进展、开发日志与工坊公告 |
+| 💡 [Ideas](https://github.com/orgs/Atelier-Official/discussions/categories/ideas) | 玩法机制、系统设计与新项目点子 |
+| 🙏 [Q&A](https://github.com/orgs/Atelier-Official/discussions/categories/q-a) | 安装、配置与使用问题 |
+| 🙌 [Show and tell](https://github.com/orgs/Atelier-Official/discussions/categories/show-and-tell) | 实机截图、技能特效与作品分享 |
+| 💬 [General](https://github.com/orgs/Atelier-Official/discussions/categories/general) | 随便聊聊，Minecraft 与 RPG 相关都行 |
+| 🗳️ [Polls](https://github.com/orgs/Atelier-Official/discussions/categories/polls) | 社区投票与方向选择 |
+
+参与社区前请先阅读 [工坊公约](https://github.com/Atelier-Official/.github/blob/main/CODE_OF_CONDUCT.md)；想贡献代码或文档，请看 [贡献指南](https://github.com/Atelier-Official/.github/blob/main/CONTRIBUTING.md)；安全相关问题请按 [安全策略](https://github.com/Atelier-Official/.github/blob/main/SECURITY.md) 私下联系，不要公开提交。
+
 ## 🗂 项目矩阵
 
 | 项目 | 方向 | 状态 |
@@ -27,6 +42,8 @@
 
 - 主理人：[Kaesong-Nan](https://github.com/Kaesong-Nan)
 - 邮箱：[cdpixel.1@gmail.com](mailto:cdpixel.1@gmail.com)
+- 社区：[GitHub Discussions](https://github.com/orgs/Atelier-Official/discussions)
+- 规范：[工坊公约](https://github.com/Atelier-Official/.github/blob/main/CODE_OF_CONDUCT.md) · [贡献指南](https://github.com/Atelier-Official/.github/blob/main/CONTRIBUTING.md) · [安全策略](https://github.com/Atelier-Official/.github/blob/main/SECURITY.md) · [帮助支持](https://github.com/Atelier-Official/.github/blob/main/SUPPORT.md)
 
 ---
 
