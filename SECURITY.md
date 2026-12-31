@@ -8,9 +8,9 @@
 
 如果你发现了可能影响用户、服务器或数据安全的问题，请**不要**在公开的 Issues 或 Discussions 中发布。
 
-请通过邮件联系：**cdpixel.1@gmail.com**
+请使用 GitHub 的私密漏洞报告功能：前往受影响的公开仓库 → **Security** → **Report a vulnerability**；若该仓库暂未开启此入口，请通过 GitHub 联系主理人 [@Kaesong-Nan](https://github.com/Kaesong-Nan)。
 
-建议在邮件中包含：
+建议在报告中包含：
 
 - 受影响的仓库、版本或提交；
 - 问题的简要描述与潜在影响；
