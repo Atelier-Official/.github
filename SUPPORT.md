@@ -25,4 +25,4 @@
 
 ## ✉ 直接联系
 
-合作或其他需要私下沟通的事项，请发送邮件至 **cdpixel.1@gmail.com**。
+合作或其他需要私下沟通的事项，请通过 GitHub 联系主理人 [@Kaesong-Nan](https://github.com/Kaesong-Nan)；也欢迎在 [工坊 Discussions](https://github.com/orgs/Atelier-Official/discussions) 留言。
