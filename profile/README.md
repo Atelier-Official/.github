@@ -32,10 +32,12 @@
 | 项目 | 方向 | 状态 |
 | :--- | :--- | :--- |
 | **Aetheris · 以太本源** | 面向 Paper / Spigot 1.21.11 的五维属性与装备系统，拆分为 `aetheris-api` / `aetheris-plugin` / `aetheris-item-core` / `aetheris-integrations` 四个模块 | 🔒 私有开发中 |
-| **Octant · 核心框架库** | 收拢可复用的底层能力与公共模块，为其余项目提供统一底座 | 🔒 私有开发中 |
+| [**Octant · 诸天承典**](https://github.com/Atelier-Official/Octant) | 面向 Paper / Spigot 的模块化 Minecraft 服务端插件开发框架（SDK）：17 个可独立启停模块，覆盖技能管线、物品与属性、事务与读条、界面与展示、数据包/资源包与动画时间线 | 🟢 MIT 开源 · v1.3.0 |
 | **Veyra · 本源之契** | 围绕「本源之契」展开的玩法方案，完善规则、流程与系统细节 | 🚧 方案完善中 |
 | **Scoria · 异火** | 「异火」体系的细化设计文档，打磨机制、表现与落地细节 | 🚧 设计文档细化中 |
 | **Gestalt · 御形众影** | 服务端权威 + 客户端渲染的技能动作与特效框架，一套 46 骨骨架同时驱动技能、时装与特效 | 🔒 私有开发中 |
+
+> 🟢 首个开源项目：**Octant（诸天承典）** 已以 MIT License 开源，欢迎服主与插件开发者使用、反馈与贡献：[Atelier-Official/Octant](https://github.com/Atelier-Official/Octant)。
 
 ## 🧭 工坊信条
 
